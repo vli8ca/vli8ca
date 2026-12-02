@@ -12,7 +12,7 @@ Based in Schwieberdingen, Germany, I work in an international environment at Bos
 
 ## Areas of focus
 
-- Software engineering and backend development
+- Software engineering and frontend development
 - Process automation and digital workflows
 - AI-powered solutions
 - Data analysis, integration and validation
@@ -20,12 +20,12 @@ Based in Schwieberdingen, Germany, I work in an international environment at Bos
 
 ## Technical skills
 
-- **Languages:** Python, JavaScript, TypeScript, HTML and CSS
+- **Languages:** Python, JavaScript, TypeScript, VBA, HTML and CSS
 - **Frontend:** React, Next.js, Angular and Tailwind CSS
 - **Backend and data:** Django, FastAPI, REST APIs and MySQL
 - **Automation:** n8n, Power Automate and RPA
 - **Data and tools:** Power BI, Excel, Git and GitHub
-- **AI:** Generative AI
+- **AI and development practices:** Generative AI, AI-powered solutions and specification-driven development
 
 ## Experience
 
@@ -52,3 +52,4 @@ Built a foundation in full-stack development, databases and software engineering
 
 - Portuguese — Native
 - English — B2, upper-intermediate
+- German — A1, currently learning
